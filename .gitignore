@@ -1,0 +1,16 @@
+# OS / editor cruft
+.DS_Store
+Thumbs.db
+*.swp
+.idea/
+.vscode/
+
+# Python (icon generator)
+__pycache__/
+*.pyc
+.venv/
+
+# Node (jsdom is only used for the local integration test)
+node_modules/
+package-lock.json
+package.json
